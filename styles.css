@@ -1,0 +1,12 @@
+/* Safe Companion Tours custom styles */
+.tour-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tour-card:hover {
+  transform: translateY(-4px);
+}
+
+.poll-bar-fill {
+  transition: width 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
